@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cheryl Dias | Technical Writer &amp; Developer Advocate</title>
+<meta name="description" content="Toronto technical writer Cheryl Dias shares her work on REST API guides at ecobee and IT operations documentation at Manulife. Open to remote roles.">
+<meta name="theme-color" content="#fbfaf6">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath stroke='%237351db' stroke-width='6' d='M16 0v32M0 16h32M5 5l22 22M5 27L27 5'/%3E%3C/svg%3E">
+<style>
+*{box-sizing:border-box}
+:root{--ink:#201e27;--purple:#7652dc;--line:#d5d2cc}
+body{margin:auto;width:min(86%,1300px);background:#fbfaf6;color:var(--ink);font:16px/1.55 "Helvetica Neue",Arial,sans-serif}
+header,nav,.actions,footer,.logo,.btn,summary,.heading{display:flex;align-items:center}
+header,footer{justify-content:space-between;padding:26px 0}
+header{border-bottom:1px solid var(--line)}
+a{color:inherit;text-decoration:none;font-weight:500}
+a:hover{color:#6844cb}
+:focus-visible{outline:3px solid var(--purple);outline-offset:5px}
+.logo{gap:10px;font-weight:700;font-size:22px;letter-spacing:-1px}
+.mark{width:32px;color:var(--purple)}
+nav{gap:clamp(18px,3vw,50px)}
+.btn{gap:10px;justify-content:center;border:1.5px solid var(--ink);padding:14px 23px;border-radius:100px;font-weight:600;line-height:1.25;transition:.18s}
+nav .btn{padding:10px 19px}
+.primary,.btn:hover{background:var(--ink);color:white}
+.primary:hover{background:#5937bd;border-color:#5937bd}
+.btn svg{width:19px;height:19px}
+.hero{display:grid;grid-template-columns:55% 45%;align-items:center;padding:clamp(60px,6vw,100px) 0}
+.status,small{font:600 12px/1.5 ui-monospace,Menlo,monospace;text-transform:uppercase;letter-spacing:1.25px}
+.status{display:flex;align-items:center;gap:12px}
+.status:before{content:"";width:9px;height:9px;background:#269456;border-radius:50%;box-shadow:0 0 0 5px #deefdf;margin-left:4px}
+h1,h2,h3,p{margin:0}
+h1{font-size:min(8.4vw,127px);line-height:1.05;letter-spacing:-.075em;margin:24px 0 12px -.045em}
+h1 span{color:var(--purple)}
+.role{font-size:clamp(21px,2.18vw,33px);letter-spacing:-.045em;font-weight:500;line-height:1.2}
+p{color:#504e58;font-size:clamp(17px,1.4vw,21px);line-height:1.55}
+.intro{max-width:28em;margin:23px 5% 32px 0}
+.actions{gap:14px;flex-wrap:wrap}
+.art{width:100%;display:block}
+section+section{border-top:1px solid var(--line);padding:55px 0 76px}
+h2{font-size:clamp(36px,3.6vw,54px);letter-spacing:-.055em;line-height:1.1}
+.heading{gap:15px;margin-bottom:34px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;align-items:start}
+details{border:1px solid #27232f;border-radius:20px;background:#e8e1ff;padding:clamp(20px,2vw,32px)}
+details:nth-child(2){background:#d9efe5}
+details:nth-child(3){background:#ffe5d3}
+summary{cursor:pointer;flex-direction:column;align-items:start;position:relative;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";position:absolute;right:0;top:0;font:26px/34px Arial;border:1px solid;border-radius:50%;width:34px;text-align:center}
+details[open] summary:after{content:"−"}
+summary:hover:after{background:var(--ink);color:white}
+summary svg{width:44px;height:44px;margin-bottom:28px}
+h3{font-size:clamp(22px,2vw,31px);letter-spacing:-.04em;line-height:1.15;margin:9px 0 15px}
+details p{font-size:17px;color:#34313c}
+details>p{border-top:1px solid #23202940;padding-top:18px;margin-top:18px}
+.split{display:grid;grid-template-columns:35% 1fr;gap:4%}
+.split p+p{margin-top:18px}
+#contact .actions{margin-top:25px}
+footer{border-top:1px solid var(--line);font-size:14px}
+@media(max-width:900px){.grid{grid-template-columns:1fr}.btn{padding:13px 17px;font-size:15px}summary svg{margin-bottom:18px}}
+@media(max-width:760px){
+body{width:89%}header{padding:18px 0}.logo{font-size:18px;gap:6px}.mark{width:25px}nav{font-size:14px;gap:15px}nav .btn{font-size:14px;padding:9px 12px}
+.hero,.split{display:block}.hero{padding:50px 0 32px}h1{font-size:min(15.5vw,96px);margin:20px 0 12px}.role{font-size:clamp(17px,4.65vw,27px)}
+.intro{margin:20px 0 25px}.art{width:min(95%,410px);margin:35px auto 0}.actions{gap:10px}
+section+section{padding:38px 0}.heading,.split h2{margin-bottom:24px}.status{font-size:11px}
+}
+@media(max-width:420px){nav .btn svg{display:none}.btn{font-size:14px;padding:13px 15px;gap:7px}nav{gap:12px}.logo{font-size:17px}}
+@media(max-width:360px){.logo span{display:none}}
+@media(prefers-reduced-motion:no-preference){
+html{scroll-behavior:smooth}
+.eyes{transform-origin:center;transform-box:fill-box;animation:blink 5s infinite}
+@keyframes blink{0%,93%,98%,100%{transform:scaleY(1)}95%{transform:scaleY(.06)}}
+}
+</style>
+</head>
+<body id="top">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs>
+<path id="star" stroke="currentColor" stroke-width="6" d="M17 0v34M0 17h34M5 5l24 24M5 29L29 5"/>
+<path id="arrow" stroke="currentColor" stroke-width="1.9" fill="none" d="M4 16 16 4M5 4h11v11"/>
+</defs></svg>
+<header>
+<a href="#top" class="logo" aria-label="Cheryl Dias home"><svg class="mark" viewBox="0 0 34 34" aria-hidden="true"><use href="#star"/></svg><span>Cheryl Dias</span></a>
+<nav aria-label="Main"><a href="#work">Work</a><a href="#about">About</a><a class="btn" href="#contact">Contact <svg viewBox="0 0 20 20" aria-hidden="true"><use href="#arrow"/></svg></a></nav>
+</header>
+<main>
+<section class="hero" aria-label="Introduction">
+<div>
+<div class="status">Open to opportunities</div>
+<h1>Cheryl Dias<span>.</span></h1>
+<div class="role">Technical Writer &amp; Developer Advocate</div>
+<p class="intro">I write API guides for developers and step-by-step procedures for IT teams. Based in Toronto, I’ve worked with teams at ecobee and Manulife.</p>
+<div class="actions">
+<a class="btn primary" href="https://www.linkedin.com/in/cdias/"><svg viewBox="0 0 20 20" aria-hidden="true"><rect width="20" height="20" rx="3" fill="white"/><path fill="#201e27" d="M3 8h3v9H3zm5 0h3v1q6-4 6 3v5h-3v-5q0-3-3 0v5H8z"/><circle cx="4.5" cy="4.7" r="1.7"/></svg>Connect on LinkedIn</a>
+<a class="btn" href="#work">View work <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M10 2v15m-6-6 6 6 6-6"/></svg></a>
+</div></div>
+<svg class="art" viewBox="0 0 520 450" aria-hidden="true" fill="#c2adff" stroke="#201e27" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+<pattern id="dots" width="5" height="5" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".95" stroke="none" fill="#201e27"/></pattern>
+<pattern id="keys" width="19" height="15" patternUnits="userSpaceOnUse"><rect x="1" y="1" width="16" height="12" rx="2" fill="#fffdf6" stroke-width="2"/></pattern>
+<path id="spark" d="M0-25Q2-2 18 0Q2 2 0 25Q-2 2-18 0Q-2-2 0-25Z"/>
+</defs>
+<ellipse fill="url(#dots)" stroke="none" cx="273" cy="370" rx="217" ry="38" transform="rotate(5 273 370)"/>
+<use href="#spark" transform="translate(52 133)" fill="#ffe38d"/>
+<use href="#spark" transform="translate(82 93) scale(.45)" fill="#201e27"/>
+<use href="#spark" transform="translate(464 107) scale(.68)" fill="#bc9fff"/>
+<path d="M424 40l14-18m0 33 25-6M65 230l-22-7m20 23-14 4" fill="none"/>
+<path d="M399 258C520 246 507 350 439 335S387 306 362 334S472 338 420 383M132 295C33 266 24 355 101 353" fill="none" stroke-width="5"/>
+<path d="M123 291v31l197 25 84-40v-38" fill="#8d72d3"/>
+<path d="M320 347v-28l84-42v30Z" fill="url(#dots)"/>
+<path d="M112 51 190 17Q198 13 212 15L401 38Q420 40 420 59v218q0 14-12 19l-82 37L112 51Z" fill="#e6dfff"/>
+<path d="M325 78 413 43Q420 47 420 59v218q0 14-12 19l-82 37Z" fill="#9677e1"/>
+<path d="M348 72v248l60-24q12-5 12-19V59q0-9-7-16Z" fill="url(#dots)" stroke-width="2"/>
+<path d="M365 95v45m9-49v45m9-49v45m9-49v45m9-49v45" stroke-width="5"/>
+<g transform="matrix(1 .12 0 1 101 48)">
+<rect width="236" height="259" rx="17"/>
+<path d="M7 200V20Q7 6 20 6h191" stroke="#e8e2ff" fill="none" stroke-width="4"/>
+<rect x="18" y="20" width="200" height="165" rx="22" fill="#8f71dc"/>
+<rect x="26" y="29" width="185" height="149" rx="23" fill="#292634"/>
+<path d="M39 69V55q0-14 15-14h29" stroke="#565064" fill="none" stroke-width="5"/>
+<g fill="#e1d5ff" stroke="none">
+<path class="eyes" d="M87 72h11v27H87zm53 0h11v27h-11z"/>
+<path d="M80 115h10v10h10v7h38v-7h10v-10h10v11h-9v9h-10v7H99v-7H89v-9h-9Z"/>
+</g>
+<path d="M65 108h14m80 0h14" stroke="#ffb59e" stroke-width="7"/>
+<rect x="23" y="211" width="26" height="23" rx="4" fill="#fffaf0"/>
+<path d="M31 222h10m-5-5v10" stroke-width="2.5"/>
+<path d="M122 218h87" stroke-width="8"/>
+<circle cx="205" cy="235" r="4" fill="#9aefaa" stroke-width="2"/>
+</g>
+<path d="M36 382v12l245 34 66-58v-12l-246-27Z" fill="#9073d1"/>
+<path d="M36 382l245 34 66-58-244-32Z" fill="#cebfff"/>
+<g transform="matrix(1 .136 -1 .855 109 332)">
+<rect width="228" height="45" fill="url(#keys)" stroke="none"/>
+<rect x="56" y="31" width="111" height="12" rx="2" fill="#fffaf0" stroke-width="2"/>
+<rect x="1" y="1" width="16" height="12" rx="2" fill="#ffad89" stroke-width="2"/>
+</g>
+<path d="M365 396q-5 18 32 20 16 0 35-23 11-17-12-23-22-8-36 6Z" fill="#9677e1"/>
+<path d="M365 396q1 10 30 11 11 0 34-25 6-8-10-13-22-7-35 7Z" fill="#d7c9ff"/>
+<path d="M382 379l39 10m-18-6 13-14" fill="none" stroke-width="2.5"/>
+</svg>
+</section>
+<section id="work">
+<div class="heading"><svg class="mark" viewBox="0 0 34 34" aria-hidden="true"><use href="#star"/></svg><h2>Selected work</h2></div>
+<div class="grid">
+<details><summary>
+<svg viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="40" height="34" rx="5"/><path d="M2 14h40M7 10h2m2 0h2m2 0h2m-1 11-6 5 6 5m12-10 6 5-6 5m-4-12-4 14"/></svg>
+<small>ecobee</small><h3>API documentation</h3><p>REST API references and integration guides for 100+ utility partners.</p></summary>
+<p>I tested requests in Postman, checked changes with engineers and wrote troubleshooting steps for partners. Across three API releases, I used developer survey feedback to refine the guides in ReadMe.</p></details>
+<details><summary>
+<svg viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M2 7q10-3 20 3 10-6 20-3v30q-10-3-20 3-10-6-20-3ZM22 10v30M7 14l10 1m-10 6 10 1m-10 6 10 1m10-14 10-1m-10 8 10-1m-10 8 10-1"/></svg>
+<small>Manulife</small><h3>Knowledge management</h3><p>A ServiceNow style guide and 50+ knowledge articles and Confluence pages for IT teams.</p></summary>
+<p>I interviewed subject matter experts to map 14 architecture processes. I turned those conversations into guides and checklists, then coordinated reviews of incident, problem and change procedures.</p></details>
+<details><summary>
+<svg viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M9 5h26q6 0 6 6v17q0 6-6 6H19L8 41v-7q-5 0-5-6V11q0-6 6-6Z"/><path d="m13 19 6 6 12-12"/></svg>
+<small>ecobee</small><h3>Customer self-service</h3><p>Help articles and troubleshooting guides with roughly 100,000 page views.</p></summary>
+<p>I worked with the managing editor to choose topics and plan publication. When customers gained the ability to delete their own accounts, I documented the steps and trained support staff. The change helped save over 10,000 hours of manual work.</p></details>
+</div>
+</section>
+<section id="about" class="split"><h2>About me</h2>
+<div><p>I studied Management Engineering at the University of Waterloo. At ecobee, I moved from answering customer questions to testing software and then writing for developers.</p>
+<p>That path shaped how I write. If a developer gets stuck on an API call, I want to run the request myself, see the response and explain what to try next.</p>
+<p>At Manulife, I brought that same approach to IT operations. I also wrote user stories for an internal AI assistant, starting with the questions people kept asking about IT services.</p></div></section>
+<section id="contact" class="split"><h2>Let’s connect.</h2><div>
+<p>I’m based in Toronto and looking for remote roles in technical writing, knowledge management or developer advocacy. If your team is hiring, I’d love to hear what you’re building.</p>
+<div class="actions"><a class="btn primary" href="https://www.linkedin.com/in/cdias/">LinkedIn <svg viewBox="0 0 20 20" aria-hidden="true"><use href="#arrow"/></svg></a><a class="btn" href="https://github.com/cherylsd">GitHub <svg viewBox="0 0 20 20" aria-hidden="true"><use href="#arrow"/></svg></a></div></div></section>
+</main>
+<footer>© Cheryl Dias<a href="#top">Back to top ↑</a></footer>
+</body></html>
